@@ -152,9 +152,9 @@ cd DemoProject
 # 初始化Git仓库
 git init
 
-# 配置Git用户信息（使用您的GitHub账号信息）
-git config --global user.name "wujinhui"
-git config --global user.email "1798637834@qq.com"
+# 配置Git用户信息
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"
 
 # 添加所有文件到暂存区
 git add .

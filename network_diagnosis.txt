@@ -1,0 +1,100 @@
+﻿=== GitHub缃戠粶杩炴帴璇婃柇缁撴灉 ===
+
+璇婃柇鏃堕棿锛?(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')
+
+
+1. 绯荤粺淇℃伅
+
+   鎿嶄綔绯荤粺锛?(Windows_NT)
+
+   璁＄畻鏈哄悕锛?(DESKTOP-ORSLCSS)
+
+   PowerShell鐗堟湰锛?(System.Collections.Hashtable.PSVersion)
+
+
+2. DNS瑙ｆ瀽娴嬭瘯
+
+   鉁?DNS瑙ｆ瀽鎴愬姛锛乣n
+   GitHub IP鍦板潃锛歚n
+   - 20.205.243.166
+
+
+
+3. TCP绔彛443杩炴帴娴嬭瘯
+
+   鉂?TCP杩炴帴澶辫触锛?(在此对象上找不到属性“ConnectTimeout”。请确认该属性存在并且可设置。.Exception.Message)
+
+
+
+4. HTTPS璇锋眰娴嬭瘯
+
+   鉁?HTTPS璇锋眰鎴愬姛锛乣n
+   鍝嶅簲鐘舵€侊細OK
+
+
+
+   IE浠ｇ悊宸插惎鐢細No
+
+   IE浠ｇ悊鏈嶅姟鍣細127.0.0.1:9000
+
+   IE浠ｇ悊渚嬪锛?(@{ProxyEnable=0; ProxyServer=127.0.0.1:9000; ProxyOverride=<-loopback>; PSPath=Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings; PSParentPath=Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion; PSChildName=Internet Settings; PSDrive=HKCU; PSProvider=Microsoft.PowerShell.Core\Registry}.ProxyOverride)
+
+
+
+   鉂?Git鏈壘鍒帮紙D:\Git\bin\git.exe锛塦n
+
+
+   闂锛欳onnection timed out锛堣繛鎺ヨ秴鏃讹級
+
+
+   瑙ｅ喅鏂规1锛氭鏌ョ綉缁滆繛鎺n
+      - 纭鏈嶅姟鍣ㄥ彲浠ヨ闂叾浠栫綉绔檂n
+      - 妫€鏌ラ槻鐏璁剧疆鏄惁闃绘浜咷itHub杩炴帴
+
+      - 妫€鏌ョ綉缁滄槸鍚︽湁娴侀噺闄愬埗
+
+
+   瑙ｅ喅鏂规2锛氭鏌NS璁剧疆
+
+      - 灏濊瘯浣跨敤鍏叡DNS锛?.8.8.8 鎴?1.1.1.1
+
+      - 鍒锋柊DNS缂撳瓨锛歩pconfig /flushdns
+
+
+   瑙ｅ喅鏂规3锛氫唬鐞嗚缃甡n
+      - 濡傛灉闇€瑕佷唬鐞嗭紝閰嶇疆Git浠ｇ悊锛歚n
+        git config --global http.proxy http://proxy.example.com:8080
+
+        git config --global https.proxy https://proxy.example.com:8080
+
+      - 濡傛灉涓嶉渶瑕佷唬鐞嗭紝绉婚櫎Git浠ｇ悊锛歚n
+        git config --global --unset http.proxy
+
+        git config --global --unset https.proxy
+
+
+   瑙ｅ喅鏂规4锛氬鍔燝it瓒呮椂鏃堕棿
+
+      - 澧炲姞HTTP瓒呮椂锛歚n
+        git config --global http.lowSpeedLimit 1000
+
+        git config --global http.lowSpeedTime 600
+
+      - 澧炲姞鏁翠綋瓒呮椂锛歚n
+        git config --global http.timeout 300
+
+
+   瑙ｅ喅鏂规5锛氫娇鐢⊿SH鏇夸唬HTTPS
+
+      - 鐢熸垚SSH瀵嗛挜骞舵坊鍔犲埌GitHub
+
+      - 鏇存敼杩滅▼浠撳簱鍦板潃涓篠SH鏍煎紡
+
+        git remote set-url origin git@github.com:username/repo.git
+
+
+   瑙ｅ喅鏂规6锛氫娇鐢℅itHub闀滃儚鎴栧姞閫熸湇鍔n
+      - 灏濊瘯浣跨敤GitHub鐨勫浗鍐呴暅鍍忔湇鍔n
+
+=== 璇婃柇瀹屾垚 ===
+
